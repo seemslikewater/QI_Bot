@@ -1,0 +1,62 @@
+{
+  "days": {
+    "1": [
+      {
+        "time": "08:00",
+        "text": "**🧩 Schritt 1 – Donnerstag Morgen (08 Uhr)**\nEs müssen **3 Erweiterungen** gekauft werden → für *Quanten-Scherben*.\n\n> ⚠️ **Achtung!** Diese müssen **längs** die Stadt erweitern (siehe Bild).\n> __💡 Tipp:__ Wählt dafür **die Seite mit den _wenigsten Hindernissen_**.\n\n__🏗️ Bauaufträge:__\n• 3× Mehrgeschossiges Haus\n• 7× Gutshaus\n• 5× Brauerei\n• 5× Gerberei\n• 7× Kirche",
+        "image": ["images/d01_1a.jpg","images/d01_1b.jpg"]
+      },
+      {
+          "time": "18:00",
+          "text": "**🧩 Schritt 1 – Donnerstag Abend (18 Uhr)**\n\n__🔧 Aktionen:__\n• **ABRISS:** 1× Kirche\n• **BAU:** 1× Imkerei *(1 h warten)*",
+          "image": "images/d01_2.jpg"
+        },
+        {
+          "time": "19:00",
+          "text": "**🧩 Schritt 1 – Donnerstag Spätabend (19 Uhr)**\n\n• 1× 12 Güter → 1 Erweiterung kaufen\n\n__🔧 Aktionen:__\n• **ABRISS:** 1× Imkerei\n• **BAU:** 2× Herrenhaus\n• **BAU:** 1× Alchemistenlabor\n• **BAU:** 1× Kirche\n• **BAU:** 1× Galgen",
+          "image": "images/d01_3.jpg"
+        }
+    ],
+    "2": [
+      { "time": "09:00", "text": "Day 2 (Fri) morning – placeholder (moved to 09:00)", "image": "images/day02_morning.jpg" },
+      { "time": "18:00", "text": "Day 2 (Fri) evening – placeholder", "image": "images/day02_evening.jpg" }
+    ],
+    "3": [
+      { "time": "08:00", "text": "Day 3 (Sat) morning – placeholder", "image": "images/day03_morning.jpg" },
+      { "time": "18:00", "text": "Day 3 (Sat) evening – placeholder", "image": "images/day03_evening.jpg" }
+    ],
+    "4": [
+      { "time": "08:00", "text": "Day 4 (Sun) morning – placeholder", "image": "images/day04_morning.jpg" },
+      { "time": "18:00", "text": "Day 4 (Sun) evening – placeholder", "image": "images/day04_evening.jpg" }
+    ],
+    "5": [
+      { "time": "08:00", "text": "Day 5 (Mon) morning – placeholder", "image": "images/day05_morning.jpg" },
+      { "time": "16:00", "text": "Day 5 (Mon) extra – placeholder (third message)", "image": "images/day05_extra.jpg" },
+      { "time": "18:00", "text": "Day 5 (Mon) evening – placeholder", "image": "images/day05_evening.jpg" }
+    ],
+    "6": [
+      { "time": "08:00", "text": "Day 6 (Tue) morning – placeholder", "image": "images/day06_morning.jpg" },
+      { "time": "18:00", "text": "Day 6 (Tue) evening – placeholder", "image": "images/day06_evening.jpg" }
+    ],
+    "7": [
+      { "time": "08:00", "text": "Day 7 (Wed) morning – placeholder", "image": "images/day07_morning.jpg" },
+      { "time": "18:00", "text": "Day 7 (Wed) evening – placeholder", "image": "images/day07_evening.jpg" }
+    ],
+    "8": [
+      { "time": "08:00", "text": "Day 8 (Thu) morning – placeholder", "image": "images/day08_morning.jpg" },
+      { "time": "18:00", "text": "Day 8 (Thu) evening – placeholder", "image": "images/day08_evening.jpg" }
+    ],
+    "9": [
+      { "time": "08:00", "text": "Day 9 (Fri) morning – placeholder", "image": "images/day09_morning.jpg" },
+      { "time": "18:00", "text": "Day 9 (Fri) evening – placeholder", "image": "images/day09_evening.jpg" }
+    ],
+    "10": [
+      { "time": "08:00", "text": "Day 10 (Sat) morning – placeholder", "image": "images/day10_morning.jpg" },
+      { "time": "18:00", "text": "Day 10 (Sat) evening – placeholder", "image": "images/day10_evening.jpg" }
+    ],
+    "11": [
+      { "time": "08:00", "text": "Day 11 (Sun) morning – placeholder", "image": "images/day11_morning.jpg" },
+      { "time": "18:00", "text": "Day 11 (Sun) evening – placeholder", "image": "images/day11_evening.jpg" }
+    ]
+  }
+}
